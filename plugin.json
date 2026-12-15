@@ -1,0 +1,21 @@
+{
+  "name": "jugaad",
+  "displayName": "Jugaad",
+  "version": "3.0.0",
+  "logo": "assets/logo.png",
+  "description": "Depth-first lateral engineering (no fake 3-option templates), a blind 3-mind council (jugaad-deep), and surgical zero-slop minimalism in code.",
+  "author": {
+    "name": "MiracleWeb3",
+    "url": "https://github.com/MiracleWeb3"
+  },
+  "homepage": "https://github.com/MiracleWeb3/jugaad",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MiracleWeb3/jugaad"
+  },
+  "suggestedPrompts": [
+    "Diagnose the real bottleneck here and find a concrete mechanism that beats the obvious approach by 10x",
+    "Run a jugaad-deep blind council of 3 independent thinkers on this major product or architecture fork",
+    "Audit this code change for over-engineering and shrink it to the smallest clean diff"
+  ]
+}
