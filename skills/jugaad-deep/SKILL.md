@@ -1,103 +1,75 @@
 ---
 name: jugaad-deep
 description: >-
-  Run a blind 3-subagent council (Organic Systems Architect, Radical Outsider,
-  Adversarial Production Saboteur) to break single-model tunnel vision and
-  crash-test designs for 7 days of real production before committing. Use when
-  the user asks for "jugaad-deep", "консилиум", "council", "deep brainstorm",
-  or wants genuinely bold, battle-hardened system architecture.
+  ONLY invoke when the user explicitly asks for "jugaad-deep", "чистая комната",
+  "clean-room", "консилиум", or "council". Never auto-trigger on normal
+  prompts. Dispatches a Clean-Room Inventor (blind to legacy code so it cannot
+  anchor on existing hacks) in parallel with a Reality Breaker, then lands the
+  breakthrough cleanly into the real project.
 ---
 
-# Jugaad Deep — Blind 3-Mind Council + Production Saboteur
+# Jugaad Deep — Clean-Room Inventor + Reality Breaker
 
-Single-pass ideation suffers from two failures: autoregressive tunnel vision
-(all options orbit one frame) and happy-path blindness (the author falls in
-love with a "clean" 15-line sandcastle that shatters in production). This skill
-dispatches **3 isolated read-only subagents in parallel** — two orthogonal
-inventors plus a ruthless **Adversarial Production Saboteur** — then collides
-their outputs so only battle-hardened breakthroughs survive.
+Reading legacy code before ideating anchors an LLM to existing files, queues,
+and hacks — making real invention nearly impossible. This skill physically
+breaks anchoring by isolating a **Clean-Room Inventor** from the existing
+codebase, running a **Reality Breaker** in parallel, and only then landing the
+breakthrough into the real system.
 
-## Step 1: Gather real shared facts
+## Step 1: Write a pure-outcome brief (ZERO legacy architecture)
 
-Before spawning panelists, collect the concrete facts that govern the problem
-(goal, hard constraints, real volumes/metrics, and — if a local repo/DB/UI is
-involved — at most 1 focused inspection to summarize actual architecture and
-pain points in <= 10 lines). Skip file exploration on purely conceptual
-questions. Keep the brief neutral — never leak your preferred solution.
+Distill the user's real desire into **4–6 neutral lines**:
+- What must happen in the real world (exact outcome & target daily yield).
+- Hard external constraints (platform rules, budget, viewport/device, timeline).
+- **Strip out ALL existing filenames, module names, DB tables, old queues, and
+  current hacks.** Do not leak the current codebase into the brief.
 
-## Step 2: Launch 3 blind subagents in one parallel turn
+## Step 2: Launch 2 blind subagents in one parallel turn
 
-Call `invoke_subagent` three times in parallel using `TypeName: "research"`
-(read-only, zero file mutations) with `Model: "inherit"`. Give each panelist the
-exact neutral brief plus this hard guardrail:
+Call `invoke_subagent` twice in parallel using `TypeName: "research"`
+(read-only, zero file mutations) with `Model: "inherit"`. Give both the exact
+pure-outcome brief plus this hard guardrail:
 
-> **Hard guardrail for every panelist:** Do NOT call any tools, read files, or
-> search. Think strictly from the brief above and reply in **<= 220 words**.
-> Never output generic advice, decorative metaphors, or partial-vs-full splits.
+> **Hard guardrail:** Do NOT call any tools, read files, or inspect any repo.
+> Think strictly from the brief above and reply in **<= 260 words**.
 
-Never let panelists see each other's output.
+1. **Role: `Clean-Room Inventor`**
+   - Mission: Pretend no legacy code exists and industry conventions are wrong.
+     Invent **1–2 radically organic, self-contained mechanisms** from scratch
+     that solve the user's desire so cleanly and powerfully they react *"holy
+     shit, I wouldn't even have thought of that"*.
+   - Rules: Pure invention, zero timid incrementalism, zero decorative
+     metaphors on generic widgets, no sci-fi. Show concretely how the living
+     mechanism works end-to-end (if money/markets are involved, anchor to cold
+     real economics).
 
-1. **Role: `Organic Systems Architect`**
-   - Mission: Reject spiderwebs of coupled scripts, queues, and flags. Invent
-     **ONE unified, organic, self-contained mechanism** that collapses the root
-     pains into a coherent engine with minimal moving parts, zero boilerplate,
-     and high real-world yield. Drop premature incrementalism — think at
-     maximum engineering ambition (grounded in real systems, no sci-fi). On
-     money/market tasks, run brutal cold unit economics first.
-   - Deliverable (<= 220 words): 1–2 concrete unified architectures (exact gears
-     + how coupling disappears) and up to 2 sharp 1-line raw sparks.
+2. **Role: `Reality & Edge-Case Breaker`**
+   - Mission: Do NOT design features. Simulate 7–30 days of ugly real operation
+     for this outcome and expose the top 4–5 concrete kill-vectors: yield
+     collapse / skip carnivals, 4 AM crash / zombie / lockfile / session
+     recovery gaps, hidden state desync, UI scroll-bloat, or fake financial
+     math — plus the exact closed-loop invariants required to survive them.
 
-2. **Role: `Radical Outsider`**
-   - Mission: Pretend the user's industry does not exist. Transplant a concrete
-     **working mechanism** (never a decorative label like "like RimWorld" on top
-     of generic widgets) from an unrelated field, OR apply **anchor-noun taboo**
-     / **2036 obituary buildable today** to reframe the system completely.
-   - 2nd-order rule: Name the #1 fatal flaw of your boldest mechanism and
-     **engineer that flaw out** before reporting.
-   - Deliverable (<= 220 words): 1–2 hardened non-obvious mechanisms (exact
-     gears + real failure boundary) and up to 2 sharp 1-line raw sparks.
+Stop calling tools and wait reactively for both replies. Do not poll.
 
-3. **Role: `Adversarial Production Saboteur`**
-   - Mission: Do NOT invent cute features. Your SOLE job is to **simulate 7–30
-     days of ugly real production** and list every concrete way typical designs
-     for this brief fail silently or catastrophically: yield collapse / "skip
-     carnivals", 4 AM crash / zombie process / stale lockfile / session expiry
-     without closed-loop self-healing, hidden state desync between flags/queues,
-     UI scroll-bloat / cramped layouts, or fairy-tale financial assumptions.
-   - Deliverable (<= 220 words): The top 4–5 concrete kill-vectors + the exact
-     **closed-loop invariants & recovery mechanisms** any serious architecture
-     MUST embed to survive them.
+## Step 3: Harden and land the breakthrough
 
-Stop calling tools and wait reactively for all 3 replies. Do not poll.
+As soon as both replies arrive:
 
-## Step 3: Collide, sabotage-proof, and synthesize (do NOT average or pad)
-
-As soon as all 3 replies arrive, synthesize **immediately** — do **not** run a
-second file-exploration detour first (exception: on a UI redesign task where
-real visual references were requested, at most 1 quick `search_web` call to
-attach real verifiable reference links):
-
-1. **Expose the core tension (1–2 lines):** Name the sharpest clash between the
-   inventors and the Saboteur. If money or revenue is involved, open with cold
-   baseline math and the exact economic/distribution wall to smash.
-2. **Sabotage-proof every surviving option:** Run the Architect's and Outsider's
-   proposals through EVERY kill-vector from the Saboteur. Merge duplicates,
-   delete anything that misses the user's real goal or collapses on yield, and
-   **embed the Saboteur's closed-loop recovery & yield invariants directly into
-   each surviving architecture** (never leave them as passive risk notes).
-3. **Present only what survived (in the user's language):**
-   - **Core Tension** (+ cold money baseline if applicable).
-   - **1–2 (at most 3) genuinely incompatible, sabotage-proof architectures** —
-     fusing Architect + Outsider when they cleanly dissolve each other's flaws.
-     Prove concretely how the gears interlock, real yield math, closed-loop
-     self-healing path, and remaining edge boundaries.
-   - **Raw Sparks Worth Keeping (optional, 2–4 lines max):** Include *only*
-     genuinely sharp unfiltered sparks. Skip if none stand out.
-   - **Strongest Bet & Ask:** Name the single strongest bet, defend why it wins
-     over 30+ days of real operation, and ask the user to choose before coding.
-   - End with 1–2 lines on what was not checked and any key risk.
-
-## Step 4: Hand off to Phase 2
-
-Once the user picks an option, follow **Phase 2 (Build clean)** from `AGENTS.md`
-— zero boilerplate and minimal coupling, with full resilience intact.
+1. **Harden the invention:** Test the Clean-Room Inventor's boldest mechanism
+   against every kill-vector from the Reality Breaker. Engineer closed-loop
+   self-healing and real yield math directly into the mechanism — **without**
+   shrinking its ambition back into a boring patch.
+2. **Land into reality (only if working in an existing repo):** Now compare the
+   hardened organism against the current codebase (at most 1 focused read if
+   not already in context) and show the cleanest way to *replace* the tangled
+   parts rather than duct-taping them. On UI redesigns, attach real verifiable
+   reference links via `search_web` if needed.
+3. **Present concisely (in the user's language):**
+   - **1** dominant organic breakthrough (or **2** genuinely incompatible bets —
+     never pad, never split partial vs full) showing how the gears interlock,
+     how it survives 4 AM failures and hits real yield, and how it replaces the
+     old tangle.
+   - Optional 2–3 sharp unfiltered 1-line sparks *only* if truly worth keeping.
+   - Ask the user to confirm or tweak before touching code.
+   - End with one line: what was not checked and any real risk.

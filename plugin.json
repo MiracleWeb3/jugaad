@@ -1,9 +1,9 @@
 {
   "name": "jugaad",
   "displayName": "Jugaad",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "logo": "assets/logo.png",
-  "description": "Organic systems-level breakthroughs crash-tested for 7 days of real production, a blind adversarial council (jugaad-deep), and zero-boilerplate implementation without cutting real resilience.",
+  "description": "Zero-bureaucracy organic systems invention, a Clean-Room Inventor skill (jugaad-deep) blind to legacy hacks, and clean low-coupling engineering.",
   "author": {
     "name": "MiracleWeb3",
     "url": "https://github.com/MiracleWeb3"
@@ -14,8 +14,8 @@
     "url": "https://github.com/MiracleWeb3/jugaad"
   },
   "suggestedPrompts": [
-    "Replace this tangled spiderweb with one organic, self-healing architecture and crash-test it for 7 days of real prod",
-    "Run a jugaad-deep blind council (Architect + Outsider + Production Saboteur) on this major system fork",
-    "Audit this diff to cut boilerplate and dead coupling without weakening error recovery or edge cases"
+    "Forget our current hacks — invent one organic mechanism that solves this cleanly from scratch",
+    "Run чистая комната (jugaad-deep) to design this blind to our legacy code and stress-test it for production",
+    "Cut boilerplate and tangled coupling from this change without weakening failure recovery"
   ]
 }
