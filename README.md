@@ -23,13 +23,13 @@ git clone https://github.com/MiracleWeb3/jugaad ~/.gemini/config/plugins/jugaad
 ```
 
 ### Triggers
-| Say *(EN / RU or close phrasing)* | Effect |
+| Say *(EN / RU or any close natural phrasing)* | Effect |
 | :--- | :--- |
 | *normal open prompt* | Ban Attractor #1 & #2 → deep root-cause engine with lean plumbing & honest 2-tier cost |
 | *exact code / bugfix* | Skip ideation menus → clean, low-coupling fix + one focused check |
-| `fan` / `10 ideas` / `more angles` / `веер` / `разброс` | 10 distinct 1-line sparks + deep-dive top 2 |
-| `wilder` / `weirder` / `unhinged` / `go wild` / `outside the box` / `диче` / `смелее` / `вне коробки` | Ban prior approaches, attack from an orthogonal plane |
-| `jugaad-deep` / `break attractor` / `shatter` / `council` / `go nuclear` / `сломай аттрактор` / `консилиум` / `разнеси` | 2-stage Causal Depth + Plumbing Elegance Relay |
+| `fan`, `10 ideas`, `more options`, `brainstorm`, `all angles` / `веер`, `разброс`, `накидай идей`, `пошире`, `разные подходы`, `шторм` | 10 distinct 1-line sparks + deep-dive top 2 |
+| `wilder`, `weirder`, `unhinged`, `go wild`, `outside the box`, `ban that`, `surprise me`, `flip it` / `диче`, `смелее`, `глубже`, `вне коробки`, `сломай шаблон`, `удиви меня`, `другая плоскость`, `банально` | Ban prior approaches, attack from an orthogonal plane |
+| `jugaad-deep`, `break attractor`, `shatter`, `council`, `go nuclear`, `clean room`, `heavy artillery`, `max depth` / `сломай аттрактор`, `консилиум`, `разнеси`, `ядерный режим`, `чистая комната`, `тяжёлая артиллерия`, `на максимум` | 2-stage Causal Depth + Plumbing Elegance Relay |
 
 ---
 

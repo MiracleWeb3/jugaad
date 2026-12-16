@@ -2,11 +2,15 @@
 name: jugaad-deep
 description: >-
   ONLY invoke when the user explicitly asks for "jugaad-deep", "break attractor",
-  "shatter", "council", "go nuclear", "hard reset", "сломай аттрактор",
-  "консилиум", or "разнеси". Never auto-trigger on normal prompts. Runs a
-  2-stage Causal Depth + Elegance Relay: Subagent 1 bans naive defaults and
-  clever symptom-imitation; Subagent 2 invents at full unbound depth; Lead
-  demolishes only plumbing add-ons while preserving 100% of the core depth.
+  "kill attractor", "shatter", "council", "deep council", "go nuclear",
+  "nuclear", "hard reset", "clean room", "heavy artillery", "max depth",
+  "сломай аттрактор", "убей аттрактор", "консилиум", "разнеси", "ядерный режим",
+  "на максимум", "максимум глубины", "тяжёлая артиллерия", "чистая комната",
+  "полный сброс", or "переизобрети до основания". Never auto-trigger on normal
+  prompts. Runs a 2-stage Causal Depth + Elegance Relay: Subagent 1 bans naive
+  defaults and clever symptom-imitation; Subagent 2 invents at full unbound
+  depth; Lead demolishes only plumbing add-ons while preserving 100% of the core
+  depth.
 ---
 
 # Jugaad Deep — 2-Stage Causal Depth + Plumbing Elegance Relay
