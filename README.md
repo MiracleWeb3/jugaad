@@ -23,13 +23,13 @@ git clone https://github.com/MiracleWeb3/jugaad ~/.gemini/config/plugins/jugaad
 ```
 
 ### Triggers
-| Say | Effect |
+| Say *(EN / RU or close phrasing)* | Effect |
 | :--- | :--- |
 | *normal open prompt* | Ban Attractor #1 & #2 → deep root-cause engine with lean plumbing & honest 2-tier cost |
 | *exact code / bugfix* | Skip ideation menus → clean, low-coupling fix + one focused check |
-| `веер` / `10 идей` | 10 distinct 1-line sparks + top 2 |
-| `диче` / `wilder` | Ban prior approaches, attack orthogonally |
-| `сломай аттрактор` / `консилиум` / `jugaad-deep` | 2-stage Causal Depth + Plumbing Elegance Relay |
+| `fan` / `10 ideas` / `more angles` / `веер` / `разброс` | 10 distinct 1-line sparks + deep-dive top 2 |
+| `wilder` / `weirder` / `unhinged` / `go wild` / `outside the box` / `диче` / `смелее` / `вне коробки` | Ban prior approaches, attack from an orthogonal plane |
+| `jugaad-deep` / `break attractor` / `shatter` / `council` / `go nuclear` / `сломай аттрактор` / `консилиум` / `разнеси` | 2-stage Causal Depth + Plumbing Elegance Relay |
 
 ---
 

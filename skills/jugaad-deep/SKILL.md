@@ -1,8 +1,9 @@
 ---
 name: jugaad-deep
 description: >-
-  ONLY invoke when the user explicitly asks for "jugaad-deep", "сломай аттрактор",
-  "консилиум", or "council". Never auto-trigger on normal prompts. Runs a
+  ONLY invoke when the user explicitly asks for "jugaad-deep", "break attractor",
+  "shatter", "council", "go nuclear", "hard reset", "сломай аттрактор",
+  "консилиум", or "разнеси". Never auto-trigger on normal prompts. Runs a
   2-stage Causal Depth + Elegance Relay: Subagent 1 bans naive defaults and
   clever symptom-imitation; Subagent 2 invents at full unbound depth; Lead
   demolishes only plumbing add-ons while preserving 100% of the core depth.
