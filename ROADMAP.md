@@ -1,13 +1,14 @@
-# Roadmap
+# roadmap
 
-- [x] Ban naive defaults (Attractor #1) and clever symptom-imitation (Attractor #2)
-- [x] Delete unnecessary plumbing instead of bolting on a 6th Watchdog daemon
-- [ ] Rewrite a 5 KB Markdown file in Rust (for blazingly fast™ prompt parsing)
-- [ ] Wrap `AGENTS.md` in Docker, Kubernetes, Kafka, and a microservice mesh
-- [ ] Launch a `$29/mo` SaaS wrapper around `git clone` with a dark-mode waitlist
-- [ ] Add a fake `Energy & Mood` slider so the agent pretends to be tired on Mondays
-- [ ] Pivot to AI-powered blockchain-enabled stigmergic synergy
+- [x] ban the first boring idea
+- [x] ban the second "smart" fake idea with greek words
+- [x] kill the 6th watchdog daemon
+- [ ] rewrite this 5kb markdown file in Rust (blazingly fast™)
+- [ ] wrap `AGENTS.md` in kubernetes + kafka + terraform
+- [ ] charge `$29/mo` for a dark-mode waitlist around `git clone`
+- [ ] add a fake `Energy` slider so the llm acts hungover on mondays
+- [ ] raise a $4M pre-seed for "stigmergic agentic synergy"
 
 ---
 
-*If you actually opened `ROADMAP.md` hoping for a Q3–Q4 Gantt chart on a 2-file plugin: you are Attractor #1. Go build your actual project.* ⚡
+if you actually opened `ROADMAP.md` on a two-file repo looking for Q4 deliverables you are Attractor #1 go ship something ⚡

@@ -1,10 +1,10 @@
-# Contributing
+# contributing
 
-Before opening a pull request, run this 3-second pre-flight check:
+3-second vibe check before opening a PR:
 
-1. Did you wrap a 2-line rule inside 400 lines of "extensible framework"? Close the tab.
-2. Did you sneak the words *"stigmergic"*, *"somatic"*, *"homeostatic"*, *"epistemic"*, or *"holistic"* into the prompt? Instant reject + public roasting.
-3. Did you add a Watchdog service to monitor a static Markdown file? Please step outside and touch grass.
-4. Did you add a new trigger synonym? Make sure it doesn't accidentally fire when someone asks *"write a script from scratch"*.
+1. wrapped a 2-line rule in 400 lines of "extensible framework"? close tab
+2. snuck *"stigmergic"*, *"somatic"*, *"homeostatic"*, *"epistemic"* or *"holistic"* in? instant reject + ratio
+3. added a watchdog daemon to monitor a static `.md` file? go outside bro
+4. added a trigger word that accidentally launches 2 subagents when someone types *"write a script from scratch"*? been there dont do it
 
-Everything else: keep it sharp, keep it short, open a PR.
+otherwise keep it short keep it mean open a PR
